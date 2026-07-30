@@ -1,21 +1,13 @@
 # Media Kit
 
-This page will be expanded before the public release.
+This section is intended for journalists, reviewers, and content creators. 
+
+This page is a placeholder and will be expanded with brand assets, press releases, and media materials before the public release of A Quiet Library.
 
 ---
 
-## About A Quiet Library
+## Related
 
-For a description of the product, see [[About]].
-
----
-
-## Assets
-
-Logos and screenshots will be available here when ready. See [[Screenshots]] for a current index.
-
----
-
-## Contact
-
-For press inquiries, please see [[Contact]].
+- [[About]]
+- [[Screenshots]]
+- [[Contact]]

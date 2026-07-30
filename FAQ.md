@@ -3,74 +3,47 @@
 ---
 
 ## What is A Quiet Library?
-
-A calm, private reading library that lets people discover new writing systems without interrupting the joy of reading. You read real texts while the application progressively replaces familiar characters with symbols from another script.
-
-See [[About]] for a full explanation.
+A reading application that helps you learn new writing systems. It replaces familiar characters with new symbols as you read.
 
 ---
 
-## Why are there no advertisements?
-
-A Quiet Library is not an advertising platform. There are no ads, no sponsored content, no third-party trackers, and no data sold to advertisers. Reading is a private act, and the application is designed to respect that.
-
----
-
-## Why are there no streaks?
-
-Streaks are a gamification mechanic designed to make you return every day. A Quiet Library does not believe in training readers through habit loops. You read because you want to read, not because the application will punish you for missing a day.
+## How does it work?
+Letters are swapped for corresponding symbols in the target script. The replacement increases at your own pace.
 
 ---
 
-## Why are there no achievements?
-
-Achievements are a gamification mechanic designed to reward specific actions. A Quiet Library is not a game. Progress is personal and private. The only person you compare yourself to is the reader you were yesterday.
-
----
-
-## Why are there no leaderboards?
-
-Learning a writing system is a personal journey. Comparing your progress against others serves no purpose in a reading library. There are no rankings, no scores, and no competitive features.
+## Can I import my own books?
+You can paste any text into the **Playground** for instant conversion. Direct file imports (like EPUB or PDF) are not currently supported.
 
 ---
 
-## Why does the application feel different?
-
-A Quiet Library is designed to feel like a library, not a dashboard. There are no streaks, no notifications, no rewards, and no advertisements. The interface steps aside and lets the book speak. Reading is the only goal.
+## Why are there no advertisements or streaks?
+To keep the experience focused and private. See [[Why A Quiet Library]].
 
 ---
 
 ## Is my reading private?
-
-Yes. A Quiet Library does not collect, store, or transmit any data about your reading. Your progress stays on your device. There is no account required, no backend watching, and no third-party tracking. Reading is a private act, and the application is designed to respect that.
-
-See also: [[Privacy]].
+Yes. All data, progress, and settings remain on your local device. No accounts, tracking services, or external databases.
 
 ---
 
 ## Which languages are supported?
-
-The initial release supports Glagolitic. The engine is designed to support many writing systems — Greek, Cyrillic, Hiragana, and others — through configuration files. See [[Languages]] for details.
+The first writing system is Glagolitic. More will be added as they meet our quality standards. See [[Languages]].
 
 ---
 
 ## Can children use the application?
-
-A Quiet Library can be used by readers of any age. However, the application does not collect data, create accounts, or verify age. Parental guidance is recommended for younger readers.
-
-See also: [[Parents]].
+Yes. No adult content, no data gathering, and no tracking. See [[Parents]].
 
 ---
 
 ## Will more books be added?
-
-A Quiet Library grows its collection over time. New books are added as they are prepared — each one reviewed and curated. There is no fixed schedule, and no algorithm deciding what appears next.
+Yes. We add curated, public domain texts over time.
 
 ---
 
-## Related
+## See also
 
 - [[About]]
 - [[Parents]]
 - [[Contact]]
-- [[Help]]

@@ -1,6 +1,6 @@
 # A Quiet Library
 
-A calm, private reading library that lets people discover new writing systems without interrupting the joy of reading.
+Welcome to the documentation for A Quiet Library.
 
 ---
 
@@ -16,14 +16,12 @@ A calm, private reading library that lets people discover new writing systems wi
 - [[FAQ]]
 - [[Parents]]
 - [[Contact]]
-- [[Help]]
 
 ## Legal
 
 - [[Privacy]]
 - [[Terms]]
 - [[Accessibility]]
-- [[Complaints]]
 
 ## Project
 

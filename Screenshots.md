@@ -1,12 +1,6 @@
 # Screenshots
 
-This page will be expanded before the public release.
-
----
-
-## Current screenshots
-
-None yet.
+Official product screenshots demonstrating the user interface, reading modes, and script conversion on desktop and mobile platforms will be published here before the public release.
 
 ---
 

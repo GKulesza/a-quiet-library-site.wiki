@@ -1,50 +1,16 @@
-# Why A Quiet Library?
+# Why A Quiet Library
 
-This page answers one question: why does this project exist?
+I wanted a way to learn new writing systems that felt like reading a book, not playing a game.
 
----
+Existing tools often rely on streaks, alerts, and competitive leaderboards. They treat attention as a commodity to be harvested. A Quiet Library is built on a different premise: that learning should be a calm, private, and focused activity.
 
-## Calm technology
+Technology should step aside to let the book speak. There are no streaks to maintain and no notifications demanding your attention. You read because you choose to, and your progress remains entirely your own.
 
-The application should feel like a library — calm, patient, and respectful. It should never manipulate, pressure, or distract. The interface steps aside and lets the book speak.
-
-Technology should disappear. When it is well made, you notice the book, not the software.
+By introducing new scripts within real texts, the application allows you to acquire recognition through rhythm and context. It is a tool for those who value their time and their attention.
 
 ---
 
-## Reading without pressure
-
-Reading is enough. There are no streaks to maintain, no notifications demanding your return, no rewards designed to trigger habit loops. You read because you want to read, not because the application trained you to.
-
-Silence is absence of demand.
-
----
-
-## Respect for attention
-
-Your attention is not a resource to be harvested. There are no leaderboards, no experience points, no competitive rankings. Progress is personal and private. The only person you compare yourself to is the reader you were yesterday.
-
-Readers are not users to be optimised. They are people who deserve calm, honesty, and privacy.
-
----
-
-## Thoughtful design
-
-Every decision is shaped by the belief that reading is enough. From the absence of notifications to the deliberate silence of the interface, the application is designed to respect the act of reading.
-
-Great libraries are remembered for their books, not their software.
-
----
-
-## Learning from real books
-
-Alphabets were invented to carry language — not to be studied in isolation. A flashcard shows you a symbol. A book shows you why that symbol matters. A Quiet Library places new scripts inside texts people already understand, so every glyph arrives with context, rhythm, and meaning.
-
-The brain remembers what it uses. Progressive replacement turns reading into practice: first a few letters change, then a few more, until the page speaks in a new script without breaking comprehension.
-
----
-
-## Related
+## See also
 
 - [[About]]
 - [[Reading Experience]]
