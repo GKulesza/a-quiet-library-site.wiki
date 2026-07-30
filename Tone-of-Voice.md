@@ -1,6 +1,6 @@
 # Tone of Voice
 
-This document captures the public voice of A Quiet Library — the words and phrases that define how the product speaks to the world.
+This document captures the public voice of AlephBits — the words and phrases that define how the product speaks to the world.
 
 ---
 
@@ -12,7 +12,7 @@ Calm. Direct. Never urgent. The tone of someone welcoming a guest into a library
 
 ## Signature phrases
 
-These phrases capture the identity of A Quiet Library. They should be preserved and used consistently.
+These phrases capture the identity of AlephBits. They should be preserved and used consistently.
 
 | Phrase | Best for |
 |--------|----------|
@@ -49,3 +49,11 @@ These phrases capture the identity of A Quiet Library. They should be preserved 
 - [[Editorial Voice]]
 - [[Writing Principles]]
 - [[About]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

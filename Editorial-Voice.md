@@ -1,6 +1,6 @@
 # Editorial Voice
 
-This document describes how A Quiet Library writes.
+This document describes how AlephBits writes.
 
 ---
 
@@ -23,3 +23,11 @@ This document describes how A Quiet Library writes.
 - [[Writing Principles]]
 - [[Tone of Voice]]
 - [[About]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

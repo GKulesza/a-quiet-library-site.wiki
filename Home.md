@@ -1,13 +1,17 @@
-# A Quiet Library
+# AlephBits
 
-Welcome to the documentation for A Quiet Library.
+**AlephBits** is a calm, private reading library for learning new writing systems through real books.
+
+It replaces characters in real books with symbols from a target script — gradually, at your own pace. You learn by reading, not by memorising flashcards or maintaining streaks. There are no notifications, no leaderboards, and no accounts.
+
+*A Quiet Library* is the reading philosophy at the heart of AlephBits — silence as the default state, no gamification, no pressure, no surveillance.
 
 ---
 
 ## Learn
 
 - [[About]]
-- [[Why A Quiet Library]]
+- [[Why AlephBits]]
 - [[Reading Experience]]
 - [[Languages]]
 
@@ -42,4 +46,8 @@ Welcome to the documentation for A Quiet Library.
 
 ---
 
-*The library is quiet, and there is no hurry.*
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

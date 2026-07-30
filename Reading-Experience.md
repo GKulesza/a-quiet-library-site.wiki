@@ -1,6 +1,6 @@
 # Reading Experience
 
-Reading in A Quiet Library feels like reading a physical book — except that, over time, the letters quietly change. The interface is designed to dissolve into the background, leaving only the text and your own pace.
+Reading in AlephBits feels like reading a physical book — except that, over time, the letters quietly change. The interface is designed to dissolve into the background, leaving only the text and your own pace.
 
 ## The Library
 
@@ -25,3 +25,11 @@ When you encounter a symbol you do not recognise, a tap reveals what it sounds l
 - [[About]]
 - [[Languages]]
 - [[Parents]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

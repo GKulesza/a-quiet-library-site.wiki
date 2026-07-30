@@ -1,6 +1,6 @@
 # Languages
 
-A Quiet Library introduces new writing systems through real texts. Each script requires accurate character mapping, verified reading materials, and a carefully tuned learning progression. A writing system is considered ready when it can be learned reliably — not when its table of characters is complete.
+AlephBits introduces new writing systems through real texts. Each script requires accurate character mapping, verified reading materials, and a carefully tuned learning progression. A writing system is considered ready when it can be learned reliably — not when its table of characters is complete.
 
 ## Currently Available
 
@@ -39,3 +39,11 @@ Scripts are not added for breadth. They are added when they can be learned well.
 - [[Reading Experience]]
 - [[Roadmap]]
 - [[FAQ]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

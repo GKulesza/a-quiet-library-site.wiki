@@ -1,6 +1,8 @@
 # Parents
 
-A Quiet Library is a calm and safe space for readers of all ages.
+AlephBits is a calm and safe space for readers of all ages — children, adults, and lifelong learners.
+
+AlephBits contains books and stories intended for adult readers, including literary fiction, essays, and historical texts. It is designed for anyone who wants to learn a new writing system through real reading.
 
 ## Safety and Privacy
 
@@ -12,7 +14,7 @@ The application is entirely free of advertisements and in-app purchases. It avoi
 
 ## Why This Approach
 
-Educational software often treats attention as a resource to be extracted — through rewards, reminders, and competitive pressure. A Quiet Library was designed to do the opposite: remove all pressure so that reading remains something a child chooses to do, not something they are compelled to maintain. The goal is not faster script acquisition. It is a reading habit that lasts.
+Educational software often treats attention as a resource to be extracted — through rewards, reminders, and competitive pressure. AlephBits was designed to do the opposite: remove all pressure so that reading remains something a child chooses to do, not something they are compelled to maintain. The goal is not faster script acquisition. It is a reading habit that lasts.
 
 ---
 
@@ -21,3 +23,11 @@ Educational software often treats attention as a resource to be extracted — th
 - [[About]]
 - [[FAQ]]
 - [[Reading Experience]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

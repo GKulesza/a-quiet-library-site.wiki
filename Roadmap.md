@@ -4,7 +4,7 @@ This page outlines areas we are currently exploring. Plans may change.
 
 ## Writing Systems
 
-Work is underway to bring additional writing systems to A Quiet Library. The current pipeline includes Greek, Cyrillic, Hiragana and Katakana, Hangul, Hebrew, Arabic, and Thai — each at a different stage of preparation. See [[Languages]] for details on availability and quality standards.
+Work is underway to bring additional writing systems to AlephBits. The current pipeline includes Greek, Cyrillic, Hiragana and Katakana, Hangul, Hebrew, Arabic, and Thai — each at a different stage of preparation. See [[Languages]] for details on availability and quality standards.
 
 ## Reading Experience
 
@@ -14,7 +14,7 @@ Work is underway to bring additional writing systems to A Quiet Library. The cur
 
 ## What Is Not Planned
 
-A Quiet Library will not include:
+AlephBits will not include:
 
 - Advertisements
 - Streaks or competitive leaderboards
@@ -27,4 +27,12 @@ A Quiet Library will not include:
 
 - [[Languages]]
 - [[Changelog]]
-- [[Why A Quiet Library]]
+- [[Why AlephBits]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

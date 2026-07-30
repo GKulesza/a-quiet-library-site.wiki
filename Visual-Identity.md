@@ -1,6 +1,6 @@
 # Visual Identity
 
-This document describes the visual direction of A Quiet Library. Detailed design specifications belong to the application repository; this page captures the public-facing identity.
+This document describes the visual direction of AlephBits. Detailed design specifications belong to the application repository; this page captures the public-facing identity.
 
 ---
 
@@ -27,14 +27,14 @@ The application favours book-like typography: serif or high-legibility typefaces
 
 ## The symbol
 
-A Quiet Library uses a Glagolitic character — **Ⰳ** — as its central symbol. It represents the hinge between reading and reflection, and serves as the product's quiet signature.
+AlephBits uses a Glagolitic character — **Ⰳ** — as its central symbol. It represents the hinge between reading and reflection, and serves as the product's quiet signature.
 
 The symbol is not a logo in the conventional sense. It is closer to a printer's mark or a press emblem: present, but never demanding attention.
 
 ---
 
-## Related
+**AlephBits**
 
-- [[Tone of Voice]]
-- [[Editorial Voice]]
-- [[About]]
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**

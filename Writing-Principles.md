@@ -1,6 +1,6 @@
 # Writing Principles
 
-These principles guide anyone writing for A Quiet Library.
+These principles guide anyone writing for AlephBits.
 
 ---
 
@@ -8,7 +8,7 @@ These principles guide anyone writing for A Quiet Library.
 
 ### 1. Write for a careful stranger
 
-Assume the reader has never heard of A Quiet Library. Assume they are intelligent, thoughtful, and reading carefully.
+Assume the reader has never heard of AlephBits. Assume they are intelligent, thoughtful, and reading carefully.
 
 ### 2. Say what something is, not what it is like
 
@@ -41,3 +41,11 @@ Not every question needs an answer. Sometimes the quietest explanation is the be
 - [[Editorial Voice]]
 - [[Tone of Voice]]
 - [[About]]
+
+---
+
+**AlephBits**
+
+*Learn writing systems through real books.*
+
+Questions or feedback? **etaosin@gmail.com**
