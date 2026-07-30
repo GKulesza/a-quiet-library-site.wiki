@@ -6,5 +6,5 @@
 
 ## Related
 
-- [FAQ](faq.md)
-- [Help](help.md)
+- [[FAQ]]
+- [[Help]]

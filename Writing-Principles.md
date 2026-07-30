@@ -38,6 +38,6 @@ Not every question needs an answer. Not every feature needs a paragraph. Sometim
 
 ## Related
 
-- [Editorial voice](editorial-voice.md)
-- [Tone of voice](tone-of-voice.md)
-- [Philosophy](../about/philosophy.md)
+- [[Editorial Voice]]
+- [[Tone of Voice]]
+- [[About]]

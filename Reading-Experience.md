@@ -4,6 +4,19 @@ A Quiet Library turns reading into a gentle path toward script recognition. This
 
 ---
 
+## Immersive reading
+
+A Quiet Library offers two ways to read:
+
+| Mode | Purpose |
+|------|---------|
+| **Reader** | Read prepared books with quizzes and session tracking |
+| **Playground** | Paste any text and experiment with conversion freely |
+
+Both use the same conversion engine. The Reader provides structure; the Playground provides freedom.
+
+---
+
 ## How it works
 
 1. You select a text — a book, an article, or content you have pasted in.
@@ -23,28 +36,7 @@ Each writing system defines its own progression path, tuned to the script's stru
 
 ---
 
-## Reader and Playground
-
-A Quiet Library offers two ways to read:
-
-| Mode | Purpose |
-|------|---------|
-| **Reader** | Read prepared books with quizzes and session tracking |
-| **Playground** | Paste any text and experiment with conversion freely |
-
-Both use the same conversion engine. The Reader provides structure; the Playground provides freedom.
-
----
-
-## Learning Analytics
-
-Progress tracking is private and optional. A Quiet Library can show you how your recognition is developing over time — not as scores or rankings, but as a quiet reflection on the journey.
-
-Analytics exist to serve the reader, not to measure them.
-
----
-
-## No interruptions
+## Uninterrupted reading
 
 Reading is never interrupted by notifications, pop-ups, or prompts. A Quiet Library does not ask you to rate your experience, share your progress, or come back tomorrow. It simply waits until you are ready to read again.
 
@@ -52,7 +44,6 @@ Reading is never interrupted by notifications, pop-ups, or prompts. A Quiet Libr
 
 ## Related
 
-- [About A Quiet Library](about.md)
-- [Philosophy](philosophy.md)
-- [Languages](languages.md)
-- [Parents](../support/parents.md)
+- [[About]]
+- [[Languages]]
+- [[Parents]]

@@ -46,4 +46,4 @@ These are not features. They are deliberate absences.
 
 ## Related
 
-- [Changelog](changelog.md)
+- [[Changelog]]

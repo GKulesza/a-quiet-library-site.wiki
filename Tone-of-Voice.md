@@ -20,7 +20,7 @@ These phrases capture the identity of A Quiet Library. They should be preserved 
 | *Learn writing systems through real books.* | Hero line |
 | *Learn by reading, not memorising.* | Differentiation |
 | *One book. Many writing systems.* | Platform story |
-| *Read. Reflect. Grow.* | Brand mark |
+| *Read. Reflect. Grow.* | Calm home / brand mark |
 | *Great libraries are remembered for their books, not their software.* | About |
 | *Readers notice books. Not engines.* | Contributor language |
 | *Books are collected, not installed.* | Library UX |
@@ -46,6 +46,6 @@ These phrases capture the identity of A Quiet Library. They should be preserved 
 
 ## Related
 
-- [Editorial voice](editorial-voice.md)
-- [Writing principles](writing-principles.md)
-- [Philosophy](../about/philosophy.md)
+- [[Editorial Voice]]
+- [[Writing Principles]]
+- [[About]]

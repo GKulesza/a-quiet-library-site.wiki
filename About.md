@@ -1,4 +1,4 @@
-# About A Quiet Library
+# About
 
 A Quiet Library is a calm, private reading library that lets people discover new writing systems without interrupting the joy of reading.
 
@@ -30,18 +30,19 @@ A Quiet Library works across macOS, Windows, Linux, iOS, and Android. Your progr
 
 ---
 
-## The quiet philosophy
+## Who we are
 
-A Quiet Library was built on a simple belief: **reading is enough**. The application should feel like a library — calm, patient, and respectful. It should never manipulate, pressure, or distract.
+**AlephBits** is the studio behind A Quiet Library. We build software for reading — calm, private, and respectful.
 
-This philosophy shapes every decision, from the absence of notifications to the deliberate silence of the interface.
+**A Quiet Library** is the product. It is the library itself: the books, the conversion, the quiet space beside reading.
+
+AlephBits is the maker. A Quiet Library is what we made.
 
 ---
 
 ## Related
 
-- [Why A Quiet Library?](why.md) — the philosophy behind the project
-- [Philosophy](philosophy.md) — the principles behind the product
-- [Reading experience](reading-experience.md) — how reading works in practice
-- [Languages](languages.md) — supported writing systems
-- [Parents](../support/parents.md) — a note for parents and caregivers
+- [[Why A Quiet Library?]]
+- [[Reading Experience]]
+- [[Languages]]
+- [[FAQ]]

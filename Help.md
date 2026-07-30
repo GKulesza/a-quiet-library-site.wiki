@@ -8,7 +8,7 @@ This page provides guidance on using A Quiet Library.
 
 Guidance is currently planned.
 
-For now, please see [About A Quiet Library](../about/about.md) and the [FAQ](faq.md) for an introduction.
+For now, please see [[About]] and the [[FAQ]] for an introduction.
 
 ---
 
@@ -16,11 +16,11 @@ For now, please see [About A Quiet Library](../about/about.md) and the [FAQ](faq
 
 Troubleshooting guidance is currently planned.
 
-If you are experiencing issues, please [contact us](contact.md).
+If you are experiencing issues, please see [[Contact]].
 
 ---
 
 ## Related
 
-- [FAQ](faq.md)
-- [Contact](contact.md)
+- [[FAQ]]
+- [[Contact]]

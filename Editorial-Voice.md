@@ -36,6 +36,6 @@ Calm. Direct. Never urgent. Write as if welcoming someone into a quiet library â
 
 ## Related
 
-- [Writing principles](writing-principles.md)
-- [Tone of voice](tone-of-voice.md)
-- [Philosophy](../about/philosophy.md)
+- [[Writing Principles]]
+- [[Tone of Voice]]
+- [[About]]

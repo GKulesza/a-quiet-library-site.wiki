@@ -35,6 +35,6 @@ The symbol is not a logo in the conventional sense. It is closer to a printer's 
 
 ## Related
 
-- [Tone of voice](tone-of-voice.md)
-- [Editorial voice](editorial-voice.md)
-- [Philosophy](../about/philosophy.md)
+- [[Tone of Voice]]
+- [[Editorial Voice]]
+- [[About]]

@@ -43,6 +43,6 @@ A Quiet Library separates the writing system (the script itself) from the learni
 
 ## Related
 
-- [About A Quiet Library](about.md)
-- [Reading experience](reading-experience.md)
-- [FAQ: Which languages are supported?](../support/faq.md#which-languages-are-supported)
+- [[About]]
+- [[Reading Experience]]
+- [[FAQ]]
