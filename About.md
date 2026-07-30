@@ -42,7 +42,7 @@ AlephBits is the maker. A Quiet Library is what we made.
 
 ## Related
 
-- [[Why A Quiet Library?]]
+- [[Why A Quiet Library]]
 - [[Reading Experience]]
 - [[Languages]]
 - [[FAQ]]

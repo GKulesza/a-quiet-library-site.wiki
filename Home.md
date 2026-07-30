@@ -7,7 +7,7 @@ A calm, private reading library that lets people discover new writing systems wi
 ## Learn
 
 - [[About]]
-- [[Why A Quiet Library?]]
+- [[Why A Quiet Library]]
 - [[Reading Experience]]
 - [[Languages]]
 
