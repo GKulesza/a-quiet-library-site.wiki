@@ -2,6 +2,8 @@
 
 A Quiet Library is a calm, private reading library that lets people discover new writing systems without interrupting the joy of reading.
 
+It is developed by AlephBits, a small studio that builds software for reading.
+
 ---
 
 ## What it does
@@ -24,7 +26,7 @@ It is not a gamified experience. There are no streaks, no leaderboards, no rewar
 
 Reading comes first. Everything else — conversion, analytics, reflection — serves reading. Nothing replaces it.
 
-The application works across macOS, Windows, Linux, iOS, and Android. Your progress stays on your device. There is no account required, no data collected, no backend watching.
+A Quiet Library works across macOS, Windows, Linux, iOS, and Android. Your progress stays on your device. There is no account required, no data collected, no backend watching.
 
 ---
 
@@ -38,6 +40,8 @@ This philosophy shapes every decision, from the absence of notifications to the 
 
 ## Related
 
+- [Why A Quiet Library?](why.md) — the philosophy behind the project
 - [Philosophy](philosophy.md) — the principles behind the product
 - [Reading experience](reading-experience.md) — how reading works in practice
 - [Languages](languages.md) — supported writing systems
+- [Parents](../support/parents.md) — a note for parents and caregivers

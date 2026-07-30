@@ -10,7 +10,7 @@ A Quiet Library is designed to support many writing systems without hard-coding 
 |--------|--------|
 | Glagolitic | Supported |
 
-The initial release supports Glagolitic. This is the script that shaped the design of the application and its identity.
+The initial release supports Glagolitic. This is the script that shaped the design of A Quiet Library and its identity.
 
 ---
 

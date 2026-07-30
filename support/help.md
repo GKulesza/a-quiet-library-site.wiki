@@ -1,12 +1,12 @@
 # Help
 
-This page will provide guidance on using A Quiet Library.
+This page provides guidance on using A Quiet Library.
 
 ---
 
 ## Getting started
 
-*Coming soon.*
+Guidance is currently planned.
 
 For now, please see [About A Quiet Library](../about/about.md) and the [FAQ](faq.md) for an introduction.
 
@@ -14,7 +14,7 @@ For now, please see [About A Quiet Library](../about/about.md) and the [FAQ](faq
 
 ## Troubleshooting
 
-*Coming soon.*
+Troubleshooting guidance is currently planned.
 
 If you are experiencing issues, please [contact us](contact.md).
 

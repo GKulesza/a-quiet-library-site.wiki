@@ -25,7 +25,7 @@ Each writing system defines its own progression path, tuned to the script's stru
 
 ## Reader and Playground
 
-The application offers two ways to read:
+A Quiet Library offers two ways to read:
 
 | Mode | Purpose |
 |------|---------|
@@ -38,7 +38,7 @@ Both use the same conversion engine. The Reader provides structure; the Playgrou
 
 ## Learning Analytics
 
-Progress tracking is private and optional. The application can show you how your recognition is developing over time — not as scores or rankings, but as a quiet reflection on the journey.
+Progress tracking is private and optional. A Quiet Library can show you how your recognition is developing over time — not as scores or rankings, but as a quiet reflection on the journey.
 
 Analytics exist to serve the reader, not to measure them.
 
@@ -46,7 +46,7 @@ Analytics exist to serve the reader, not to measure them.
 
 ## No interruptions
 
-Reading is never interrupted by notifications, pop-ups, or prompts. The application does not ask you to rate your experience, share your progress, or come back tomorrow. It simply waits until you are ready to read again.
+Reading is never interrupted by notifications, pop-ups, or prompts. A Quiet Library does not ask you to rate your experience, share your progress, or come back tomorrow. It simply waits until you are ready to read again.
 
 ---
 
@@ -55,3 +55,4 @@ Reading is never interrupted by notifications, pop-ups, or prompts. The applicat
 - [About A Quiet Library](about.md)
 - [Philosophy](philosophy.md)
 - [Languages](languages.md)
+- [Parents](../support/parents.md)

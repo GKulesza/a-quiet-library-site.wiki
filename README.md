@@ -10,7 +10,7 @@ It is the single source of truth for all public-facing information.
 
 A Quiet Library is a calm, private reading library that lets people discover new writing systems without interrupting the joy of reading.
 
-The application — **AlephBits** — is a cross-platform reader that progressively replaces familiar characters with symbols from another writing system, turning real books into a gentle path toward script recognition.
+The application — **A Quiet Library** — is a cross-platform reader that progressively replaces familiar characters with symbols from another writing system, turning real books into a gentle path toward script recognition.
 
 ---
 
@@ -37,10 +37,10 @@ No website framework has been introduced yet. The repository is designed so that
 
 ## Where the application lives
 
-The application source code — the AlephBits reader — is maintained in a separate repository. This repository is about the *product*, not the *code*.
+The application source code — the A Quiet Library reader — is maintained in a separate repository. This repository is about the *product*, not the *code*.
 
 - **You are here** → public website, documentation, and knowledge base
-- **AlephBits application** → a private repository for the app itself
+- **A Quiet Library application** → a private repository for the app itself
 
 ---
 
