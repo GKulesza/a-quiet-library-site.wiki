@@ -4,15 +4,7 @@ This page outlines areas we are currently exploring. Plans may change.
 
 ## Writing Systems
 
-We are exploring the addition of several scripts. Each requires careful preparation of mapping data, learning profiles, and reading content. Areas under exploration include:
-
-- Greek
-- Cyrillic
-- Hiragana and Katakana
-- Hangul
-- Hebrew
-- Arabic
-- Thai
+Work is underway to bring additional writing systems to A Quiet Library. The current pipeline includes Greek, Cyrillic, Hiragana and Katakana, Hangul, Hebrew, Arabic, and Thai — each at a different stage of preparation. See [[Languages]] for details on availability and quality standards.
 
 ## Reading Experience
 
@@ -20,7 +12,7 @@ We are exploring the addition of several scripts. Each requires careful preparat
 - **Family Reading**: Books curated for shared reading experiences.
 - **Private Progress**: Optional ways to reflect on your learning journey.
 
-## What is Not Planned
+## What Is Not Planned
 
 A Quiet Library will not include:
 
@@ -33,5 +25,6 @@ A Quiet Library will not include:
 
 ## See also
 
+- [[Languages]]
 - [[Changelog]]
 - [[Why A Quiet Library]]

@@ -3,12 +3,12 @@
 ---
 
 ## What is A Quiet Library?
-A reading application that helps you learn new writing systems. It replaces familiar characters with new symbols as you read.
+A reading application that helps you learn new writing systems. It replaces familiar characters with new symbols as you read — gradually, at your own pace, without interrupting the reading experience.
 
 ---
 
 ## How does it work?
-Letters are swapped for corresponding symbols in the target script. The replacement increases at your own pace.
+Letters are swapped for corresponding symbols in the target script. The replacement increases at your own pace. A page might start with ten percent converted and, over time, reach one hundred percent — all while you read normally.
 
 ---
 
@@ -18,27 +18,27 @@ You can paste any text into the **Playground** for instant conversion. Direct fi
 ---
 
 ## Why are there no advertisements or streaks?
-To keep the experience focused and private. See [[Why A Quiet Library]].
+Because attention should not be harvested. Advertisements, streaks, and competitive leaderboards turn reading into a game that demands daily participation. A Quiet Library treats reading as a self-directed activity. You read because you choose to, not because a notification told you to.
 
 ---
 
 ## Is my reading private?
-Yes. All data, progress, and settings remain on your local device. No accounts, tracking services, or external databases.
+Yes. All data, progress, and settings remain on your local device. No accounts, no cloud sync, no tracking services.
 
 ---
 
 ## Which languages are supported?
-The first writing system is Glagolitic. More will be added as they meet our quality standards. See [[Languages]].
+The first writing system is **Glagolitic** (the historical Slavic alphabet). Greek, Cyrillic, Hiragana, Katakana, Hangul, Hebrew, Arabic, and Thai are in various stages of preparation. Each new script is released only when its character mapping, reading materials, and learning progression meet our quality standards.
 
 ---
 
 ## Can children use the application?
-Yes. No adult content, no data gathering, and no tracking. See [[Parents]].
+Yes. No adult content, no data gathering, no tracking, no social features. The application is designed to be safe for independent use at any age.
 
 ---
 
 ## Will more books be added?
-Yes. We add curated, public domain texts over time.
+Yes. We add curated public domain texts over time. Books are selected for how well they work with gradual script conversion — not every text survives the transition well.
 
 ---
 
